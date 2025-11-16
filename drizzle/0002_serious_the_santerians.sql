@@ -1,0 +1,1 @@
+ALTER TABLE `parent_documents` MODIFY COLUMN `fullText` longtext NOT NULL;

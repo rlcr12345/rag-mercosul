@@ -1,5 +1,27 @@
 {
   "version": "7",
   "dialect": "mysql",
-  "entries": []
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1763242182373,
+      "tag": "0000_soft_santa_claus",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1763242228790,
+      "tag": "0001_misty_strong_guy",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1763246814678,
+      "tag": "0002_serious_the_santerians",
+      "breakpoints": true
+    }
+  ]
 }
